@@ -21,7 +21,7 @@
                 "open_issues": 185,
                 "owner": "stefanprodan",
                 "repo": "AspNetCoreRateLimit",
-                "stars": 3164,
+                "stars": 3165,
                 "topics": [
                   "asp-net-core",
                   "middleware",
@@ -228,7 +228,7 @@
                 "open_issues": 52,
                 "owner": "security-code-scan",
                 "repo": "security-code-scan",
-                "stars": 977,
+                "stars": 978,
                 "topics": [
                   "analysis",
                   "analyzer",
@@ -258,7 +258,7 @@
                 "id": 5582516,
                 "language": "C#",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T00:34:42Z",
+                "last_commit": "2026-11-28T00:32:12Z",
                 "open_issues": 258,
                 "owner": "SonarSource",
                 "repo": "sonar-dotnet",
@@ -316,8 +316,8 @@
                 "id": 45247496,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T20:25:17Z",
-                "open_issues": 150,
+                "last_commit": "2026-11-28T14:06:44Z",
+                "open_issues": 144,
                 "owner": "snyk",
                 "repo": "cli",
                 "stars": 5720,
@@ -501,7 +501,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:28:53.742Z",
+    "last_updated": "2026-11-28T21:31:57.534Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome .NET Security Resources",
