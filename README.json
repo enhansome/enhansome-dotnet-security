@@ -141,7 +141,7 @@
                 "open_issues": 4,
                 "owner": "jitbit",
                 "repo": "AspNetSaml",
-                "stars": 416,
+                "stars": 417,
                 "topics": [
                   "asp-net",
                   "asp-net-core",
@@ -258,8 +258,8 @@
                 "id": 5582516,
                 "language": "C#",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T00:32:12Z",
-                "open_issues": 258,
+                "last_commit": "2026-12-01T01:14:37Z",
+                "open_issues": 260,
                 "owner": "SonarSource",
                 "repo": "sonar-dotnet",
                 "stars": 925,
@@ -316,11 +316,11 @@
                 "id": 45247496,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T12:38:05Z",
-                "open_issues": 142,
+                "last_commit": "2026-12-01T03:28:03Z",
+                "open_issues": 139,
                 "owner": "snyk",
                 "repo": "cli",
-                "stars": 5719,
+                "stars": 5721,
                 "topics": [
                   "monitor",
                   "security",
@@ -501,7 +501,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:33:14.330Z",
+    "last_updated": "2026-12-01T04:25:55.467Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome .NET Security Resources",
